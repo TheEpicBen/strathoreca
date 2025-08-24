@@ -1,0 +1,14 @@
+{
+  "name": "webfixer-wrapper",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "npm --prefix WebFixer install",
+    "build": "npm --prefix WebFixer run build",
+    "start": "npm --prefix WebFixer run start",
+    "dev": "npm --prefix WebFixer run dev"
+  }
+}
